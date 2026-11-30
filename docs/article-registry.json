@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-11-25T02:23:03.367Z",
+  "_generated": "2026-11-30T05:21:51.055Z",
   "_description": "Auto-generated from concepts.yaml + article frontmatter. LLM 生成文章時參考此檔案做跨文章連結。執行 node scripts/generate-article-registry.mjs 重新產生。",
   "concepts": {
     "OpenClaw": {
@@ -2664,6 +2664,27 @@
       ],
       "concepts_referenced": [],
       "link": "/articles/openrouter-free-llm-api-key/"
+    },
+    {
+      "slug": "leave-time-for-who-matters",
+      "title": "學會將工作交給 AI，把時間留給最重要的人：聽歌學AI 主打歌〈把時間留給最重要的人〉",
+      "description": "信箱回不完、答應孩子的晚餐又遲到？這首聽歌學AI 主打歌唱的是四個小步驟：先讓 AI 把你的重點寫成信，再接上連接器讀信、只寫草稿，接著加上定時，每天早上草稿備好等你確認。這篇附 MV、Podcast，並寫清楚公司信箱接連接器前要先確認資安規定。",
+      "scene": "鴨編的碎碎念",
+      "difficulty": "入門",
+      "contentType": "guide",
+      "tags": [
+        "Agent",
+        "Prompt",
+        "整合",
+        "設定"
+      ],
+      "prerequisites": [
+        "start-ai-agent"
+      ],
+      "modules": [],
+      "concepts_defined": [],
+      "concepts_referenced": [],
+      "link": "/articles/leave-time-for-who-matters/"
     }
   ]
 }
