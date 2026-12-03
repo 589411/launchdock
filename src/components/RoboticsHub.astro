@@ -1,0 +1,117 @@
+---
+import { getCollection } from 'astro:content';
+import type { Locale } from '../i18n/ui';
+
+interface Props {
+  lang?: Locale;
+}
+
+const { lang = 'zh-tw' } = Astro.props;
+const isEn = lang === 'en';
+const base = isEn ? '/en/articles/' : '/articles/';
+
+// 系列文章：順序即閱讀順序（slug 中英共用）。標題、說明、分鐘數直接讀文章 frontmatter，避免與文章漂移。
+const slugs = [
+  'robot-vacuum-blindfold-compass',
+  'robot-vacuum-occupancy-grid',
+  'robot-vacuum-particle-filter',
+  'robot-vacuum-astar-slam',
+  'robot-vacuum-hardware-and-ai',
+];
+const verbs = isEn
+  ? ['Measure', 'Draw', 'Guess', 'Move', 'The skeleton']
+  : ['量', '畫', '猜', '走', '骨架'];
+
+const all = isEn ? await getCollection('articlesEn') : await getCollection('articles');
+const items = slugs
+  .map((slug, i) => {
+    const entry = all.find((a) => a.id === slug);
+    return entry ? { slug, verb: verbs[i], entry } : null;
+  })
+  .filter((x): x is NonNullable<typeof x> => x !== null);
+
+const copy = {
+  eyebrow: isEn ? 'Robotics · Duck editor’s ramblings' : '機器人專區・鴨編的碎碎念',
+  h1: isEn
+    ? 'How does a robot vacuum measure, guess and move?'
+    : '掃地機器人怎麼「量、猜、走」？',
+  lead: isEn
+    ? 'Picture walking blindfolded with a compass that slowly drifts. That is what a robot vacuum does every day. Five short posts, no background needed, explain how it still cleans the floor.'
+    : '想像你蒙著眼睛，拿著一支會慢慢跑偏的指南針走路。掃地機器人每天都在這樣打掃。這 5 篇短文，零基礎也能讀，說明它怎麼還是把地掃乾淨。',
+  start: isEn ? 'Start with Part 1' : '從第 1 篇開始',
+  minutes: isEn ? 'min read' : '分鐘',
+  part: isEn ? 'Part' : '第',
+  partSuffix: isEn ? '' : ' 篇',
+  playTitle: isEn ? 'Play it yourself' : '自己動手玩',
+  playDesc: isEn
+    ? 'An interactive teaching site (in Traditional Chinese) lets you drag sliders: odometry drift, occupancy grids, particle filters, A*, cleaning patterns and the full SLAM loop. No install needed.'
+    : '互動教學站讓你拖滑桿、自己調參數：里程計漂移、佔據格地圖、粒子濾波、A*、清掃走法，到完整的 SLAM 迴圈。不用安裝。',
+  teach: isEn ? 'Open the teaching site ↗' : '打開互動教學站 ↗',
+  repo: isEn ? 'Open-source code on GitHub ↗' : 'GitHub 開源專案 ↗',
+};
+---
+
+<div class="max-w-[900px] mx-auto px-4 sm:px-6 py-12">
+  <p class="text-xs font-semibold tracking-widest uppercase text-accent2 mb-3">{copy.eyebrow}</p>
+  <h1 class="text-3xl sm:text-4xl font-bold mb-4">{copy.h1}</h1>
+  <p class="text-text-secondary leading-relaxed max-w-2xl mb-10">{copy.lead}</p>
+
+  <ol class="grid gap-4 mb-12">
+    {items.map((it, i) => (
+      <li>
+        <a
+          href={`${base}${it.slug}/`}
+          class="group block rounded-2xl bg-surface-light border border-surface-lighter p-5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md"
+        >
+          <div class="flex items-center gap-3 mb-2">
+            <span class="text-xs font-semibold text-text-muted">
+              {copy.part}{i + 1}{copy.partSuffix}
+            </span>
+            <span class="text-xs font-bold px-2 py-0.5 rounded-full bg-surface border border-surface-lighter text-accent2">{it.verb}</span>
+            <span class="text-xs text-text-muted ml-auto">{it.entry.data.estimatedMinutes} {copy.minutes}</span>
+          </div>
+          <h2 class="text-lg font-bold mb-2 group-hover:text-accent2 transition-colors">{it.entry.data.title}</h2>
+          <p class="text-sm text-text-secondary leading-relaxed">{it.entry.data.description}</p>
+        </a>
+      </li>
+    ))}
+  </ol>
+
+  {items[0] && (
+    <p class="mb-12">
+      <a
+        href={`${base}${items[0].slug}/`}
+        class="inline-block rounded-xl bg-accent2 text-white font-semibold px-5 py-3 hover:opacity-90 transition-opacity"
+      >
+        {copy.start}
+      </a>
+    </p>
+  )}
+
+  <section class="rounded-2xl border border-surface-lighter bg-surface-light p-6">
+    <h2 class="text-xl font-bold mb-2">{copy.playTitle}</h2>
+    <p class="text-text-secondary text-sm leading-relaxed mb-4">{copy.playDesc}</p>
+    <div class="flex flex-wrap gap-3">
+      <a
+        href="https://robot-vacuum.launchdock.app/teach/"
+        target="_blank"
+        rel="noopener"
+        data-track-outbound="robot-vacuum-teach"
+        data-placement="robotics-hub"
+        class="rounded-xl border border-accent2 text-accent2 font-semibold px-4 py-2 text-sm hover:bg-surface transition-colors"
+      >
+        {copy.teach}
+      </a>
+      <a
+        href="https://github.com/589411/lab-robot-vacuum"
+        target="_blank"
+        rel="noopener"
+        data-track-outbound="robot-vacuum-repo"
+        data-placement="robotics-hub"
+        class="rounded-xl border border-surface-lighter text-text-secondary font-semibold px-4 py-2 text-sm hover:bg-surface transition-colors"
+      >
+        {copy.repo}
+      </a>
+    </div>
+  </section>
+</div>

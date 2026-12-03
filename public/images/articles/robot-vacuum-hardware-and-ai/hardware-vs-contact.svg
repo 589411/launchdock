@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="硬體會越來越好，輪子與地面的接觸問題不會消失" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<title>硬體會越來越好，輪子與地面的接觸問題不會消失</title><desc>左邊是會持續進步的感測與運算硬體，右邊是輪子與地板接觸帶來的打滑問題</desc>
+<rect x="1" y="1" width="798" height="438" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="30" y="42" font-size="22" font-weight="bold" fill="#0f3460" text-anchor="start">會越做越好的，跟不會消失的</text>
+<rect x="30" y="64" width="350" height="320" rx="10" fill="#ffffff" stroke="#2e7d32" stroke-width="2"/>
+<text x="205" y="98" font-size="18" font-weight="bold" fill="#2e7d32" text-anchor="middle">會越做越小、越準</text>
+<rect x="56" y="130" width="298" height="58" rx="8" fill="#eef7ee"/>
+<text x="72" y="155" font-size="16" font-weight="bold" fill="#24292f" text-anchor="start">伺服馬達</text>
+<text x="72" y="176" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">更小、更精準的控制</text>
+<rect x="56" y="206" width="298" height="58" rx="8" fill="#eef7ee"/>
+<text x="72" y="231" font-size="16" font-weight="bold" fill="#24292f" text-anchor="start">IMU（慣性感測器）</text>
+<text x="72" y="252" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">偏移漂移越來越小</text>
+<rect x="56" y="282" width="298" height="58" rx="8" fill="#eef7ee"/>
+<text x="72" y="307" font-size="16" font-weight="bold" fill="#24292f" text-anchor="start">光達與晶片</text>
+<text x="72" y="328" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">更便宜、算得更快</text>
+<rect x="420" y="64" width="350" height="320" rx="10" fill="#ffffff" stroke="#d32f2f" stroke-width="2"/>
+<text x="595" y="98" font-size="18" font-weight="bold" fill="#d32f2f" text-anchor="middle">不會消失：輪子碰到地面</text>
+<circle cx="595" cy="215" r="48" fill="#eef1f5" stroke="#0f3460" stroke-width="4"/>
+<circle cx="595" cy="215" r="6" fill="#0f3460"/>
+<line x1="450" y1="263" x2="740" y2="263" stroke="#24292f" stroke-width="4"/>
+<line x1="470" y1="266" x2="460" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="492" y1="266" x2="482" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="514" y1="266" x2="504" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="536" y1="266" x2="526" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="558" y1="266" x2="548" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="580" y1="266" x2="570" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="602" y1="266" x2="592" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="624" y1="266" x2="614" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="646" y1="266" x2="636" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="668" y1="266" x2="658" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="690" y1="266" x2="680" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="712" y1="266" x2="702" y2="278" stroke="#8b949e" stroke-width="2"/>
+<line x1="734" y1="266" x2="724" y2="278" stroke="#8b949e" stroke-width="2"/>
+<text x="595" y="308" font-size="15" font-weight="bold" fill="#24292f" text-anchor="middle">地毯、水漬、灰塵、門檻</text>
+<text x="595" y="332" font-size="15" font-weight="bold" fill="#d32f2f" text-anchor="middle">輪子轉了 ≠ 機器人真的走了</text>
+<text x="595" y="356" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">這一步發生在零件之外</text>
+<text x="30" y="416" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">所以才需要「用光達等外部量測，把誤差拉回來」。</text>
+<text x="784" y="426" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

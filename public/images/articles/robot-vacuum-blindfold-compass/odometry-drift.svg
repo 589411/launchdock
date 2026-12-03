@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="里程計漂移：真實路徑與機器人的估計" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<title>里程計漂移：真實路徑與機器人的估計</title><desc>橘色實線是真實路徑，藍色虛線是機器人自己的估計，兩者越走越分岔，終點出現誤差</desc>
+<rect x="1" y="1" width="798" height="458" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="30" y="42" font-size="22" font-weight="bold" fill="#0f3460" text-anchor="start">輪式里程計：真實路徑 vs 機器人的估計</text>
+<polyline points="100,380 100,190 400,190" fill="none" stroke="#d97706" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="100,380 106,280 124,190 440,130" fill="none" stroke="#1976d2" stroke-width="4" stroke-dasharray="10 7" stroke-linejoin="round"/>
+<line x1="400" y1="190" x2="440" y2="130" stroke="#d32f2f" stroke-width="2.5" stroke-dasharray="3 4"/>
+<circle cx="100" cy="380" r="9" fill="#0f3460"/>
+<circle cx="400" cy="190" r="8" fill="#d97706"/>
+<circle cx="440" cy="130" r="8" fill="#1976d2"/>
+<text x="100" y="412" font-size="14" font-weight="normal" fill="#24292f" text-anchor="middle">起點（大家都一樣）</text>
+<text x="412" y="216" font-size="14" font-weight="bold" fill="#d97706" text-anchor="start">真實終點</text>
+<text x="428" y="112" font-size="14" font-weight="bold" fill="#1976d2" text-anchor="end">機器人以為的終點</text>
+<text x="468" y="170" font-size="14" font-weight="bold" fill="#d32f2f" text-anchor="start">誤差</text>
+<text x="560" y="100" font-size="17" font-weight="bold" fill="#0f3460" text-anchor="start">怎麼看這張圖</text>
+<text x="560" y="132" font-size="15" font-weight="bold" fill="#d97706" text-anchor="start">橘色實線：真實走過的路</text>
+<text x="560" y="156" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">（機器人自己看不到）</text>
+<text x="560" y="196" font-size="15" font-weight="bold" fill="#1976d2" text-anchor="start">藍色虛線：機器人以為的路</text>
+<text x="560" y="220" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">（它只能相信這條）</text>
+<text x="560" y="264" font-size="15" font-weight="normal" fill="#24292f" text-anchor="start">走得越遠，兩條線分岔越多。</text>
+<text x="560" y="288" font-size="15" font-weight="normal" fill="#24292f" text-anchor="start">誤差只會累積，不會自己縮回來。</text>
+<text x="560" y="340" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">示意圖：路徑為說明用，非實測資料</text>
+<text x="784" y="446" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

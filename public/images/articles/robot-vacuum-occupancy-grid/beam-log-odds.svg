@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-label="一束光達射線如何改變格子的機率" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<title>一束光達射線如何改變格子的機率</title><desc>光束穿過的格子機率下降，終點格子機率上升，重複觀測後信心累積</desc>
+<rect x="1" y="1" width="798" height="468" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="30" y="42" font-size="22" font-weight="bold" fill="#0f3460" text-anchor="start">光束穿過 = 降低，光束終點 = 升高</text>
+<text x="70" y="134" font-size="16" font-weight="bold" fill="#0f3460" text-anchor="start">第 1 束之後</text>
+<rect x="70" y="148" width="80" height="64" rx="6" fill="#cfe3f7" stroke="#8b949e"/>
+<text x="110" y="188" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">40%</text>
+<rect x="160" y="148" width="80" height="64" rx="6" fill="#cfe3f7" stroke="#8b949e"/>
+<text x="200" y="188" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">40%</text>
+<rect x="250" y="148" width="80" height="64" rx="6" fill="#cfe3f7" stroke="#8b949e"/>
+<text x="290" y="188" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">40%</text>
+<rect x="340" y="148" width="80" height="64" rx="6" fill="#cfe3f7" stroke="#8b949e"/>
+<text x="380" y="188" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">40%</text>
+<rect x="430" y="148" width="80" height="64" rx="6" fill="#cfe3f7" stroke="#8b949e"/>
+<text x="470" y="188" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">40%</text>
+<rect x="520" y="148" width="80" height="64" rx="6" fill="#cfe3f7" stroke="#8b949e"/>
+<text x="560" y="188" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">40%</text>
+<rect x="610" y="148" width="80" height="64" rx="6" fill="#0f3460" stroke="#8b949e"/>
+<text x="650" y="188" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">70%</text>
+<text x="70" y="240" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">穿過 1 次：−0.4（約 40%）　命中 1 次：+0.85（約 70%）</text>
+<circle cx="38" cy="180" r="14" fill="#0f3460"/>
+<line x1="52" y1="180" x2="70" y2="180" stroke="#d97706" stroke-width="3"/>
+<text x="70" y="276" font-size="16" font-weight="bold" fill="#0f3460" text-anchor="start">第 3 束之後（同一條光束重複 3 次）</text>
+<rect x="70" y="290" width="80" height="64" rx="6" fill="#9cc4ec" stroke="#8b949e"/>
+<text x="110" y="330" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">23%</text>
+<rect x="160" y="290" width="80" height="64" rx="6" fill="#9cc4ec" stroke="#8b949e"/>
+<text x="200" y="330" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">23%</text>
+<rect x="250" y="290" width="80" height="64" rx="6" fill="#9cc4ec" stroke="#8b949e"/>
+<text x="290" y="330" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">23%</text>
+<rect x="340" y="290" width="80" height="64" rx="6" fill="#9cc4ec" stroke="#8b949e"/>
+<text x="380" y="330" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">23%</text>
+<rect x="430" y="290" width="80" height="64" rx="6" fill="#9cc4ec" stroke="#8b949e"/>
+<text x="470" y="330" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">23%</text>
+<rect x="520" y="290" width="80" height="64" rx="6" fill="#9cc4ec" stroke="#8b949e"/>
+<text x="560" y="330" font-size="19" font-weight="bold" fill="#24292f" text-anchor="middle">23%</text>
+<rect x="610" y="290" width="80" height="64" rx="6" fill="#0f3460" stroke="#8b949e"/>
+<text x="650" y="330" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">93%</text>
+<text x="70" y="382" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">穿過 3 次：−1.2（約 23%）　命中 3 次：+2.55（約 93%）</text>
+<circle cx="38" cy="322" r="14" fill="#0f3460"/>
+<line x1="52" y1="322" x2="70" y2="322" stroke="#d97706" stroke-width="3"/>
+<text x="70" y="418" font-size="14" font-weight="normal" fill="#24292f" text-anchor="start">前提：每格從 0（50%，不知道）開始、同一格連續被命中 3 次。</text>
+<text x="70" y="440" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">模擬器為了防止「假牆」，把命中格的上限設在 1.5，所以實際約 82%。</text>
+<text x="784" y="456" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

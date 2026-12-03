@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="SLAM 迴圈：感測、定位、建圖、規劃、控制" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<title>SLAM 迴圈：感測、定位、建圖、規劃、控制</title><desc>五個步驟接成一圈，每一步吃上一步的估計；目標是控制誤差而不是消除誤差</desc>
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#1976d2"/></marker></defs>
+<rect x="1" y="1" width="798" height="458" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="30" y="42" font-size="22" font-weight="bold" fill="#0f3460" text-anchor="start">SLAM：把五件事接成一圈</text>
+<line x1="452.5" y1="114.4" x2="565.0" y2="187.5" stroke="#1976d2" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="595.0" y1="234.0" x2="564.5" y2="337.4" stroke="#1976d2" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="478.7" y1="371.4" x2="325.3" y2="371.4" stroke="#1976d2" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="237.3" y1="341.0" x2="206.8" y2="237.6" stroke="#1976d2" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="231.4" y1="189.2" x2="343.9" y2="116.1" stroke="#1976d2" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="344.0" y="68.0" width="112" height="64" rx="10" fill="#ffffff" stroke="#0f3460" stroke-width="2"/>
+<text x="400.0" y="96.0" font-size="19" font-weight="bold" fill="#0f3460" text-anchor="middle">感測</text>
+<text x="400.0" y="119.0" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">光達量到什麼</text>
+<rect x="565.1" y="171.6" width="112" height="64" rx="10" fill="#ffffff" stroke="#0f3460" stroke-width="2"/>
+<text x="621.1206400386232" y="199.6474508437579" font-size="19" font-weight="bold" fill="#0f3460" text-anchor="middle">定位</text>
+<text x="621.1206400386232" y="222.6474508437579" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">我在哪</text>
+<rect x="480.7" y="339.4" width="112" height="64" rx="10" fill="#ffffff" stroke="#0f3460" stroke-width="2"/>
+<text x="536.6600711579999" y="367.3525491562421" font-size="19" font-weight="bold" fill="#0f3460" text-anchor="middle">建圖</text>
+<text x="536.6600711579999" y="390.3525491562421" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">牆在哪</text>
+<rect x="207.3" y="339.4" width="112" height="64" rx="10" fill="#ffffff" stroke="#0f3460" stroke-width="2"/>
+<text x="263.339928842" y="367.3525491562421" font-size="19" font-weight="bold" fill="#0f3460" text-anchor="middle">規劃</text>
+<text x="263.339928842" y="390.3525491562421" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">往哪走</text>
+<rect x="122.9" y="171.6" width="112" height="64" rx="10" fill="#ffffff" stroke="#0f3460" stroke-width="2"/>
+<text x="178.87935996137676" y="199.6474508437579" font-size="19" font-weight="bold" fill="#0f3460" text-anchor="middle">控制</text>
+<text x="178.87935996137676" y="222.6474508437579" font-size="13" font-weight="normal" fill="#57606a" text-anchor="middle">輪子轉起來</text>
+<text x="400" y="244" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">控制誤差，</text>
+<text x="400" y="268" font-size="17" font-weight="bold" fill="#d32f2f" text-anchor="middle">不是消除誤差</text>
+<text x="30" y="436" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">每一步吃的都是上一步的「估計」，所以小錯會繞圈放大；要靠修正與防呆把它壓住。</text>
+<text x="784" y="446" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

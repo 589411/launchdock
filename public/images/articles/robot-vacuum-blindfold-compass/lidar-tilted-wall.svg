@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="光達量得準，但起點估歪，牆就畫歪" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<title>光達量得準，但起點估歪，牆就畫歪</title><desc>橘色是真實的牆，藍色虛線是機器人用錯誤起點方向畫出的牆</desc>
+<rect x="1" y="1" width="798" height="458" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="30" y="42" font-size="22" font-weight="bold" fill="#0f3460" text-anchor="start">每次測距很準，但「從哪裡量」是估的</text>
+<line x1="40" y1="120" x2="420" y2="120" stroke="#d97706" stroke-width="6"/>
+<line x1="62" y1="102" x2="440" y2="140" stroke="#1976d2" stroke-width="4" stroke-dasharray="10 7"/>
+<line x1="230" y1="330" x2="230" y2="120" stroke="#d97706" stroke-width="2" stroke-dasharray="2 5"/>
+<line x1="230" y1="330" x2="251" y2="130.5" stroke="#1976d2" stroke-width="2" stroke-dasharray="2 5"/>
+<circle cx="230" cy="330" r="16" fill="#0f3460"/>
+<text x="230" y="372" font-size="14" font-weight="normal" fill="#24292f" text-anchor="middle">機器人（真實位置）</text>
+<text x="40" y="100" font-size="15" font-weight="bold" fill="#d97706" text-anchor="start">真實的牆</text>
+<text x="300" y="88" font-size="15" font-weight="bold" fill="#1976d2" text-anchor="start">機器人畫出來的牆</text>
+<text x="520" y="100" font-size="17" font-weight="bold" fill="#0f3460" text-anchor="start">算一個例子</text>
+<text x="520" y="132" font-size="15" font-weight="normal" fill="#24292f" text-anchor="start">光達量到牆在 3 公尺外</text>
+<text x="520" y="156" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">（這一步誤差約 2.5 公分）</text>
+<text x="520" y="196" font-size="15" font-weight="normal" fill="#24292f" text-anchor="start">但它以為自己面向的方向</text>
+<text x="520" y="220" font-size="15" font-weight="normal" fill="#24292f" text-anchor="start">偏了大約 6 度</text>
+<text x="520" y="260" font-size="15" font-weight="bold" fill="#d32f2f" text-anchor="start">3 公尺外的牆會偏約 0.3 公尺</text>
+<text x="520" y="284" font-size="15" font-weight="bold" fill="#d32f2f" text-anchor="start">牆就被畫歪了約 30 公分</text>
+<text x="520" y="340" font-size="13" font-weight="normal" fill="#57606a" text-anchor="start">示意圖：角度為放大呈現</text>
+<text x="784" y="446" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

@@ -573,3 +573,53 @@ GitHub:
   shortDescEn: "The AI doesn't perform actions itself; it requests them (\"please look this up\"), a program runs the request, and the result goes back to the AI"
   canonicalArticle: "ai-keywords-glossary"
   relatedArticles: ["llm-tool-calling-era", "mcp-protocol", "ai-agent-anatomy"]
+
+# ── 機器人專區（2026-12-03 新增）────────────────────────────
+
+里程計:
+  displayName: "里程計（Odometry）"
+  aliases: ["里程計", "輪式里程計", "Wheel Odometry", "Odometry", "odometry"]
+  shortDesc: "靠數輪子轉了幾圈來推算「走了多遠、轉了多少」的方法；便宜，但打滑和尺寸誤差會一路累積"
+  shortDescEn: "Estimating how far and how much a robot moved by counting wheel turns; cheap, but slip and size errors keep accumulating"
+  canonicalArticle: "robot-vacuum-blindfold-compass"
+  relatedArticles: ["robot-vacuum-particle-filter", "robot-vacuum-hardware-and-ai"]
+
+光達:
+  displayName: "光達（LiDAR）"
+  aliases: ["光達", "LiDAR", "lidar", "Lidar"]
+  shortDesc: "用雷射光測距的感測器；掃地機器人頭頂旋轉的小凸起，每圈朝各方向量「多遠有東西」"
+  shortDescEn: "A laser ranging sensor; the spinning bump on a robot vacuum measures how far the nearest thing is in every direction"
+  canonicalArticle: "robot-vacuum-blindfold-compass"
+  relatedArticles: ["robot-vacuum-occupancy-grid", "robot-vacuum-particle-filter"]
+
+佔據格地圖:
+  displayName: "佔據格地圖（Occupancy Grid Map）"
+  aliases: ["佔據格地圖", "佔據格", "Occupancy Grid", "occupancy grid"]
+  shortDesc: "把空間切成小格子，每格記錄「這裡有東西的機率」；光束穿過就降、命中就升，靠重複觀測累積信心"
+  shortDescEn: "Cutting space into small cells that each store the chance something is there; beams passing through lower it, hits raise it, and repeated observations build confidence"
+  canonicalArticle: "robot-vacuum-occupancy-grid"
+  relatedArticles: ["robot-vacuum-particle-filter", "robot-vacuum-astar-slam"]
+
+粒子濾波:
+  displayName: "粒子濾波（Particle Filter）"
+  aliases: ["粒子濾波", "Particle Filter", "particle filter"]
+  shortDesc: "用一堆「我可能在這裡」的猜測（粒子）估計位置；預測、加權、重採樣，讓猜測逐漸收斂成一個"
+  shortDescEn: "Estimating position with many 'I might be here' guesses (particles); predict, weight and resample so the guesses converge into one"
+  canonicalArticle: "robot-vacuum-particle-filter"
+  relatedArticles: ["robot-vacuum-astar-slam", "robot-vacuum-hardware-and-ai"]
+
+A*:
+  displayName: "A*（A star）"
+  aliases: ["A*", "A star"]
+  shortDesc: "格狀地圖上的找路演算法：每格看「已走成本＋估計剩餘成本」，挑總和最小的展開"
+  shortDescEn: "A path-finding algorithm for grid maps: for each cell it adds the cost so far to an estimate of the cost left, and expands the smallest total"
+  canonicalArticle: "robot-vacuum-astar-slam"
+  relatedArticles: ["robot-vacuum-occupancy-grid"]
+
+SLAM:
+  displayName: "SLAM（同步定位與建圖）"
+  aliases: ["SLAM", "同步定位與建圖"]
+  shortDesc: "把感測、定位、建圖、規劃、控制接成一圈，同時定位又建圖；重點是控制誤差，不是消除誤差"
+  shortDescEn: "Tying sensing, localization, mapping, planning and control into one loop, localizing and mapping at the same time; the aim is to control error, not eliminate it"
+  canonicalArticle: "robot-vacuum-astar-slam"
+  relatedArticles: ["robot-vacuum-blindfold-compass", "robot-vacuum-hardware-and-ai"]
