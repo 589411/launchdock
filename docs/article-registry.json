@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-05T01:04:54.178Z",
+  "_generated": "2026-12-05T01:05:13.274Z",
   "_description": "Auto-generated from concepts.yaml + article frontmatter. LLM 生成文章時參考此檔案做跨文章連結。執行 node scripts/generate-article-registry.mjs 重新產生。",
   "concepts": {
     "OpenClaw": {
@@ -2892,6 +2892,22 @@
         "SLAM"
       ],
       "link": "/articles/robot-vacuum-hardware-and-ai/"
+    },
+    {
+      "slug": "line-stickers",
+      "title": "藍鴨網站周邊商品第一彈：LINE 貼圖",
+      "description": "經營 AI 教學網站真的不容易：每天要讀大量技術文件和報告，還要親自試過才推薦。如果你覺得這裡的文章有幫助，可以用購買 LINE 貼圖的方式，支持我們繼續整理更多實用的文章。",
+      "scene": "鴨編的碎碎念",
+      "difficulty": "入門",
+      "contentType": "guide",
+      "tags": [
+        "LINE"
+      ],
+      "prerequisites": [],
+      "modules": [],
+      "concepts_defined": [],
+      "concepts_referenced": [],
+      "link": "/articles/line-stickers/"
     }
   ]
 }
