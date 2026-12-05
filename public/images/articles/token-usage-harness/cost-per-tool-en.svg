@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Hermes was the most expensive: 3.4x the lean loop" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<rect x="0.5" y="0.5" width="799" height="479" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#24292f">Same job, three tools: a 3x cost gap</text>
+<text x="32" y="76" font-size="14" fill="#57606a">Hermes was the most expensive: 3.4x the lean loop. Same model (glm-5.3), three small tasks (USD)</text>
+<text x="32" y="132" font-size="18" font-weight="700" fill="#24292f">Hermes</text>
+<text x="32" y="176" font-size="13" fill="#57606a">20 requests, 3.4x the lean loop</text>
+<rect x="210" y="110" width="420.0" height="40" rx="6" fill="#d32f2f"/>
+<text x="640.0" y="129" font-size="16" font-weight="700" fill="#24292f">$0.204</text>
+<text x="32" y="232" font-size="18" font-weight="700" fill="#24292f">pi</text>
+<text x="32" y="276" font-size="13" fill="#57606a">23 requests, 1.3x the lean loop</text>
+<rect x="210" y="210" width="162.7" height="40" rx="6" fill="#1976d2"/>
+<text x="382.7" y="229" font-size="16" font-weight="700" fill="#24292f">$0.079</text>
+<text x="32" y="332" font-size="18" font-weight="700" fill="#24292f">Lean loop</text>
+<text x="32" y="376" font-size="13" fill="#57606a">19 requests, the baseline for this comparison</text>
+<rect x="210" y="310" width="125.3" height="40" rx="6" fill="#2e7d32"/>
+<text x="345.3" y="329" font-size="16" font-weight="700" fill="#24292f">$0.061</text>
+<text x="32" y="436" font-size="13" fill="#57606a">Cost estimated from unit prices. Output was similar; the gap is mostly input.</text>
+<text x="776" y="464" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

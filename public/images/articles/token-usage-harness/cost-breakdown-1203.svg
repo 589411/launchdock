@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-label="12/3 那一天，錢花在哪裡？" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<rect x="0.5" y="0.5" width="799" height="469" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#24292f">12/3 那一天，錢花在哪裡？</text>
+<text x="32" y="76" font-size="14" fill="#57606a">95.2M token、約 $32 的開發日</text>
+<text x="32" y="118" font-size="16" font-weight="700" fill="#24292f">Token 用量</text>
+<rect x="32.0" y="130" width="700.8" height="44" fill="#1976d2"/>
+<rect x="732.8" y="130" width="29.8" height="44" fill="#f9a825"/>
+<rect x="762.6" y="130" width="5.4" height="44" fill="#d32f2f"/>
+<text x="32" y="238" font-size="16" font-weight="700" fill="#24292f">花費</text>
+<rect x="32.0" y="250" width="541.5" height="44" fill="#1976d2"/>
+<rect x="573.5" y="250" width="123.8" height="44" fill="#f9a825"/>
+<rect x="697.3" y="250" width="70.7" height="44" fill="#d32f2f"/>
+<rect x="32" y="328" width="16" height="16" rx="3" fill="#1976d2"/>
+<text x="58" y="341" font-size="14" fill="#24292f">快取讀取：用量占 95.2%、花費占 73.6%（90.65M token、約 $23.57）</text>
+<rect x="32" y="356" width="16" height="16" rx="3" fill="#f9a825"/>
+<text x="58" y="369" font-size="14" fill="#24292f">新輸入：用量占 4.0%、花費占 16.8%（3.85M token、約 $5.39）</text>
+<rect x="32" y="384" width="16" height="16" rx="3" fill="#d32f2f"/>
+<text x="58" y="397" font-size="14" fill="#24292f">輸出：用量占 0.7%、花費占 9.6%（0.70M token、約 $3.08）</text>
+<text x="32" y="426" font-size="13" fill="#57606a">快取很便宜，但量大到仍占花費七成以上。花費依實驗單價推算（合計約 $32.04），和帳單 $32.17 差不到 1%。</text>
+<text x="776" y="454" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

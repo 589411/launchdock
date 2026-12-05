@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-label="Where did the money go on Dec 3?" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<rect x="0.5" y="0.5" width="799" height="469" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#24292f">Where did the money go on Dec 3?</text>
+<text x="32" y="76" font-size="14" fill="#57606a">A development day of 95.2M tokens and about $32</text>
+<text x="32" y="118" font-size="16" font-weight="700" fill="#24292f">Token volume</text>
+<rect x="32.0" y="130" width="700.8" height="44" fill="#1976d2"/>
+<rect x="732.8" y="130" width="29.8" height="44" fill="#f9a825"/>
+<rect x="762.6" y="130" width="5.4" height="44" fill="#d32f2f"/>
+<text x="32" y="238" font-size="16" font-weight="700" fill="#24292f">Cost</text>
+<rect x="32.0" y="250" width="541.5" height="44" fill="#1976d2"/>
+<rect x="573.5" y="250" width="123.8" height="44" fill="#f9a825"/>
+<rect x="697.3" y="250" width="70.7" height="44" fill="#d32f2f"/>
+<rect x="32" y="328" width="16" height="16" rx="3" fill="#1976d2"/>
+<text x="58" y="341" font-size="14" fill="#24292f">Cache read: 95.2% of tokens, 73.6% of cost (90.65M tokens, ~$23.57)</text>
+<rect x="32" y="356" width="16" height="16" rx="3" fill="#f9a825"/>
+<text x="58" y="369" font-size="14" fill="#24292f">New input: 4.0% of tokens, 16.8% of cost (3.85M tokens, ~$5.39)</text>
+<rect x="32" y="384" width="16" height="16" rx="3" fill="#d32f2f"/>
+<text x="58" y="397" font-size="14" fill="#24292f">Output: 0.7% of tokens, 9.6% of cost (0.70M tokens, ~$3.08)</text>
+<text x="32" y="426" font-size="13" fill="#57606a">Cache is cheap, yet still over 70% of cost. Estimate ~$32.04 vs $32.17 billed.</text>
+<text x="776" y="454" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-05T01:05:13.274Z",
+  "_generated": "2026-12-05T03:44:46.617Z",
   "_description": "Auto-generated from concepts.yaml + article frontmatter. LLM 生成文章時參考此檔案做跨文章連結。執行 node scripts/generate-article-registry.mjs 重新產生。",
   "concepts": {
     "OpenClaw": {
@@ -519,6 +519,20 @@
       "shortDescEn": "A free, open-source runtime for terminal AI assistants: gives Claude Code, Codex and others a place to live and lets them call each other and hand off tasks and reports with the hc command (it is not an AI assistant itself)",
       "canonicalArticle": "herdr",
       "link": "/articles/herdr/"
+    },
+    "Prompt Caching": {
+      "displayName": "快取讀取（Prompt Caching）",
+      "shortDesc": "工具重送的內容和上一次相同時，供應商用較低單價計費；便宜但不免費，量大時仍可能是最大一筆",
+      "shortDescEn": "When a tool resends content identical to the previous request, the provider bills it at a lower rate; cheap but not free, and still often the biggest line item at volume",
+      "canonicalArticle": "token-usage-harness",
+      "link": "/articles/token-usage-harness/"
+    },
+    "Compaction": {
+      "displayName": "對話壓縮（Compaction）",
+      "shortDesc": "把已經很長的對話摘要成短版，讓每次請求不必整包重送舊內容",
+      "shortDescEn": "Summarizing a long conversation into a short version so each request doesn't resend all the old content",
+      "canonicalArticle": "token-usage-harness",
+      "link": "/articles/token-usage-harness/"
     }
   },
   "articles": [
@@ -2011,7 +2025,8 @@
         "Context Engineering"
       ],
       "concepts_referenced": [
-        "RAG"
+        "RAG",
+        "Compaction"
       ],
       "link": "/articles/ai-agent-memory-guide/"
     },
@@ -2359,7 +2374,9 @@
         "LLM",
         "Context Engineering",
         "Context Window",
-        "推理模型"
+        "推理模型",
+        "Prompt Caching",
+        "Compaction"
       ],
       "link": "/articles/token-economics/"
     },
@@ -2690,6 +2707,31 @@
       "link": "/articles/voice-input-ai-context/"
     },
     {
+      "slug": "token-usage-harness",
+      "title": "同樣的模型、同樣的工作，工具不同差 3 倍花費：token 到底花在哪？",
+      "description": "我們用同一個模型、同樣的小任務，換三種 AI 工具對照。Hermes 最貴，花費是精簡直接呼叫的 3.4 倍。差別不在模型，而在工具每次都偷偷重送的東西。這篇拆解 token 花在哪、12/3 一天燒掉 $32 的原因，以及你明天就能做的檢查。",
+      "scene": "鴨編的碎碎念",
+      "difficulty": "中級",
+      "contentType": "guide",
+      "tags": [
+        "Token",
+        "Agent",
+        "API",
+        "LLM",
+        "成本控制"
+      ],
+      "prerequisites": [
+        "token-economics"
+      ],
+      "modules": [],
+      "concepts_defined": [
+        "Prompt Caching",
+        "Compaction"
+      ],
+      "concepts_referenced": [],
+      "link": "/articles/token-usage-harness/"
+    },
+    {
       "slug": "leave-time-for-who-matters",
       "title": "學會將工作交給 AI，把時間留給最重要的人：聽歌學AI 主打歌〈把時間留給最重要的人〉",
       "description": "信箱回不完、答應孩子的晚餐又遲到？這首聽歌學AI 主打歌唱的是四個小步驟：先讓 AI 把你的重點寫成信，再接上連接器讀信、只寫草稿，接著加上定時，每天早上草稿備好等你確認。這篇附 MV、Podcast，並寫清楚公司信箱接連接器前要先確認資安規定。",
@@ -2760,7 +2802,8 @@
       "concepts_referenced": [
         "Tool Poisoning",
         "Loop",
-        "工具調用"
+        "工具調用",
+        "Prompt Caching"
       ],
       "link": "/articles/ai-agent-anatomy/"
     },

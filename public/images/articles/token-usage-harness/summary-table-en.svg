@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Side-by-side summary" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<rect x="0.5" y="0.5" width="799" height="419" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#24292f">Side-by-side summary</text>
+<text x="32" y="76" font-size="14" fill="#57606a">Same model (glm-5.3), three small tasks, all done correctly</text>
+<rect x="20" y="104" width="760" height="40" fill="#0f3460"/>
+<text x="32" y="130" font-size="14" font-weight="700" fill="#ffffff">Tool</text>
+<text x="170" y="130" font-size="14" font-weight="700" fill="#ffffff">Fixed baggage</text>
+<text x="320" y="130" font-size="14" font-weight="700" fill="#ffffff">Avg input / req</text>
+<text x="480" y="130" font-size="14" font-weight="700" fill="#ffffff">Requests</text>
+<text x="580" y="130" font-size="14" font-weight="700" fill="#ffffff">3-task cost</text>
+<text x="665" y="130" font-size="14" font-weight="700" fill="#ffffff">vs lean loop</text>
+<rect x="20" y="144" width="760" height="60" fill="#eef2f7"/>
+<text x="32" y="180" font-size="15" font-weight="700" fill="#d32f2f">Hermes</text>
+<text x="170" y="180" font-size="15" font-weight="400" fill="#24292f">18,410 tok</text>
+<text x="320" y="180" font-size="15" font-weight="400" fill="#24292f">18,419 tok</text>
+<text x="480" y="180" font-size="15" font-weight="400" fill="#24292f">20</text>
+<text x="580" y="180" font-size="15" font-weight="400" fill="#24292f">$0.204</text>
+<text x="690" y="180" font-size="15" font-weight="400" fill="#24292f">3.4x</text>
+<text x="32" y="240" font-size="15" font-weight="700" fill="#1976d2">pi</text>
+<text x="170" y="240" font-size="15" font-weight="400" fill="#24292f">1,688 tok</text>
+<text x="320" y="240" font-size="15" font-weight="400" fill="#24292f">4,080 tok</text>
+<text x="480" y="240" font-size="15" font-weight="400" fill="#24292f">23</text>
+<text x="580" y="240" font-size="15" font-weight="400" fill="#24292f">$0.079</text>
+<text x="690" y="240" font-size="15" font-weight="400" fill="#24292f">1.3x</text>
+<rect x="20" y="264" width="760" height="60" fill="#eef2f7"/>
+<text x="32" y="300" font-size="15" font-weight="700" fill="#2e7d32">Lean loop</text>
+<text x="170" y="300" font-size="15" font-weight="400" fill="#24292f">765 tok</text>
+<text x="320" y="300" font-size="15" font-weight="400" fill="#24292f">3,848 tok</text>
+<text x="480" y="300" font-size="15" font-weight="400" fill="#24292f">19</text>
+<text x="580" y="300" font-size="15" font-weight="400" fill="#24292f">$0.061</text>
+<text x="690" y="300" font-size="15" font-weight="400" fill="#24292f">1x (baseline)</text>
+<text x="32" y="376" font-size="13" fill="#57606a">Fixed baggage = input tokens of the first request. vs lean loop = lean-loop cost as 1x. Costs estimated from unit prices.</text>
+<text x="776" y="404" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

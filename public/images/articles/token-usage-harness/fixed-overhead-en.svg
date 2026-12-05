@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Before any work starts, the baggage already differs 10x+" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<rect x="0.5" y="0.5" width="799" height="479" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#24292f">Before any work starts, the baggage already differs 10x+</text>
+<text x="32" y="76" font-size="14" fill="#57606a">Input tokens of the first request (incl. the task itself; resent every round)</text>
+<text x="32" y="132" font-size="18" font-weight="700" fill="#24292f">Hermes</text>
+<text x="32" y="176" font-size="13" fill="#57606a">System prompt ~25 KB + 21 tool descriptions ~52 KB</text>
+<rect x="210" y="110" width="420.0" height="40" rx="6" fill="#d32f2f"/>
+<text x="640.0" y="129" font-size="16" font-weight="700" fill="#24292f">18,410</text>
+<text x="640.0" y="147" font-size="13" fill="#57606a">token</text>
+<text x="32" y="232" font-size="18" font-weight="700" fill="#24292f">pi</text>
+<text x="32" y="276" font-size="13" fill="#57606a">System prompt ~2.4 KB + 4 tool descriptions ~3.1 KB</text>
+<rect x="210" y="210" width="38.5" height="40" rx="6" fill="#1976d2"/>
+<text x="258.5" y="229" font-size="16" font-weight="700" fill="#24292f">1,688</text>
+<text x="258.5" y="247" font-size="13" fill="#57606a">token</text>
+<text x="32" y="332" font-size="18" font-weight="700" fill="#24292f">Lean loop</text>
+<text x="32" y="376" font-size="13" fill="#57606a">System prompt ~0.3 KB + 4 tool descriptions ~1.1 KB</text>
+<rect x="210" y="310" width="17.5" height="40" rx="6" fill="#2e7d32"/>
+<text x="237.5" y="329" font-size="16" font-weight="700" fill="#24292f">765</text>
+<text x="237.5" y="347" font-size="13" fill="#57606a">token</text>
+<text x="32" y="436" font-size="13" fill="#57606a">KB = bytes of that part; tokens = input actually counted.</text>
+<text x="776" y="464" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="同樣的工作，三種工具差 3 倍花費" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<rect x="0.5" y="0.5" width="799" height="479" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="32" y="48" font-size="24" font-weight="700" fill="#24292f">同樣的工作，三種工具差 3 倍花費</text>
+<text x="32" y="76" font-size="14" fill="#57606a">Hermes 最貴，花費是精簡直接呼叫的 3.4 倍；模型都是 glm-5.3、三輪小任務合計（單位：美元）</text>
+<text x="32" y="132" font-size="18" font-weight="700" fill="#24292f">Hermes</text>
+<text x="32" y="176" font-size="13" fill="#57606a">20 次請求，是精簡版的 3.4 倍</text>
+<rect x="210" y="110" width="420.0" height="40" rx="6" fill="#d32f2f"/>
+<text x="640.0" y="129" font-size="16" font-weight="700" fill="#24292f">$0.204</text>
+<text x="640.0" y="147" font-size="13" fill="#57606a"></text>
+<text x="32" y="232" font-size="18" font-weight="700" fill="#24292f">pi</text>
+<text x="32" y="276" font-size="13" fill="#57606a">23 次請求，是精簡版的 1.3 倍</text>
+<rect x="210" y="210" width="162.7" height="40" rx="6" fill="#1976d2"/>
+<text x="382.7" y="229" font-size="16" font-weight="700" fill="#24292f">$0.079</text>
+<text x="382.7" y="247" font-size="13" fill="#57606a"></text>
+<text x="32" y="332" font-size="18" font-weight="700" fill="#24292f">精簡直接呼叫</text>
+<text x="32" y="376" font-size="13" fill="#57606a">19 次請求，這次的比較基準</text>
+<rect x="210" y="310" width="125.3" height="40" rx="6" fill="#2e7d32"/>
+<text x="345.3" y="329" font-size="16" font-weight="700" fill="#24292f">$0.061</text>
+<text x="345.3" y="347" font-size="13" fill="#57606a"></text>
+<text x="32" y="436" font-size="13" fill="#57606a">費用依實驗用單價推算；輸出量三組差不多，差別幾乎都在輸入。</text>
+<text x="776" y="464" text-anchor="end" font-size="12" fill="#8b949e">launchdock.app</text>
+</svg>

@@ -633,3 +633,21 @@ Herdr:
   shortDescEn: "A free, open-source runtime for terminal AI assistants: gives Claude Code, Codex and others a place to live and lets them call each other and hand off tasks and reports with the hc command (it is not an AI assistant itself)"
   canonicalArticle: "herdr"
   relatedArticles: ["multi-agent-swarm", "start-ai-agent", "install-claude-code"]
+
+# ── 用量與成本（2026-12-05 新增）────────────────────────────
+
+Prompt Caching:
+  displayName: "快取讀取（Prompt Caching）"
+  aliases: ["Prompt Caching", "prompt caching", "快取讀取", "Cache Read"]
+  shortDesc: "工具重送的內容和上一次相同時，供應商用較低單價計費；便宜但不免費，量大時仍可能是最大一筆"
+  shortDescEn: "When a tool resends content identical to the previous request, the provider bills it at a lower rate; cheap but not free, and still often the biggest line item at volume"
+  canonicalArticle: "token-usage-harness"
+  relatedArticles: ["token-economics", "ai-agent-anatomy"]
+
+Compaction:
+  displayName: "對話壓縮（Compaction）"
+  aliases: ["Compaction", "compaction", "對話壓縮", "壓縮門檻"]
+  shortDesc: "把已經很長的對話摘要成短版，讓每次請求不必整包重送舊內容"
+  shortDescEn: "Summarizing a long conversation into a short version so each request doesn't resend all the old content"
+  canonicalArticle: "token-usage-harness"
+  relatedArticles: ["ai-agent-memory-guide", "token-economics"]
