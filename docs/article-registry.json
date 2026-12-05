@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-03T22:54:17.214Z",
+  "_generated": "2026-12-05T01:04:54.178Z",
   "_description": "Auto-generated from concepts.yaml + article frontmatter. LLM 生成文章時參考此檔案做跨文章連結。執行 node scripts/generate-article-registry.mjs 重新產生。",
   "concepts": {
     "OpenClaw": {
@@ -512,6 +512,13 @@
       "shortDescEn": "Tying sensing, localization, mapping, planning and control into one loop, localizing and mapping at the same time; the aim is to control error, not eliminate it",
       "canonicalArticle": "robot-vacuum-astar-slam",
       "link": "/articles/robot-vacuum-astar-slam/"
+    },
+    "Herdr": {
+      "displayName": "Herdr",
+      "shortDesc": "免費開源的終端機 AI 助理執行環境：讓 Claude Code、Codex 等助理有地方住，並能用 hc 指令互相叫人、交接任務與回報（本身不是 AI 助理）",
+      "shortDescEn": "A free, open-source runtime for terminal AI assistants: gives Claude Code, Codex and others a place to live and lets them call each other and hand off tasks and reports with the hc command (it is not an AI assistant itself)",
+      "canonicalArticle": "herdr",
+      "link": "/articles/herdr/"
     }
   },
   "articles": [
@@ -557,7 +564,9 @@
       ],
       "modules": [],
       "concepts_defined": [],
-      "concepts_referenced": [],
+      "concepts_referenced": [
+        "Herdr"
+      ],
       "link": "/articles/start-ai-agent/"
     },
     {
@@ -689,7 +698,9 @@
       "concepts_defined": [
         "Claude Code"
       ],
-      "concepts_referenced": [],
+      "concepts_referenced": [
+        "Herdr"
+      ],
       "link": "/articles/install-claude-code/"
     },
     {
@@ -1405,6 +1416,30 @@
       "link": "/articles/chrome-ai-extensions/"
     },
     {
+      "slug": "herdr",
+      "title": "Herdr 是什麼？讓 Claude Code、Codex 互相叫人、交接工作的「值班室」",
+      "description": "Herdr 不是又一個 AI 助理，而是讓你已經在用的終端機 AI 助理（例如 Claude Code、Codex）有地方住、能互相叫人、做完能回報的免費開源工具。這篇用白話講它怎麼靠一個叫 hc 的指令交接工作，以及「交接上下文」到底交了什麼、沒交什麼。",
+      "scene": "核心功能",
+      "difficulty": "中級",
+      "contentType": "guide",
+      "tags": [
+        "Agent",
+        "Claude Code",
+        "Codex",
+        "整合",
+        "CLI"
+      ],
+      "prerequisites": [
+        "start-ai-agent"
+      ],
+      "modules": [],
+      "concepts_defined": [
+        "Herdr"
+      ],
+      "concepts_referenced": [],
+      "link": "/articles/herdr/"
+    },
+    {
       "slug": "mcp-servers-picks",
       "title": "MCP Server 該裝哪些？2026 年 12 個有公信力的精選，加三條不會被下毒的安全鐵律",
       "description": "登錄站上有 12 萬個 MCP Server，但 43% 有命令注入漏洞。鴨編給你三層濾網、12 個官方維護的精選，以及在 Claude Desktop／Claude Code 接上第一個 MCP 的最短路徑。",
@@ -2032,7 +2067,8 @@
       "concepts_referenced": [
         "Agent",
         "Agent Memory",
-        "ReAct"
+        "ReAct",
+        "Herdr"
       ],
       "link": "/articles/multi-agent-swarm/"
     },

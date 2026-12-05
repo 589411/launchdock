@@ -623,3 +623,13 @@ SLAM:
   shortDescEn: "Tying sensing, localization, mapping, planning and control into one loop, localizing and mapping at the same time; the aim is to control error, not eliminate it"
   canonicalArticle: "robot-vacuum-astar-slam"
   relatedArticles: ["robot-vacuum-blindfold-compass", "robot-vacuum-hardware-and-ai"]
+
+# ── 多 Agent 協作工具（2026-11-24 新增）────────────────────
+
+Herdr:
+  displayName: "Herdr"
+  aliases: ["Herdr", "herdr-core"]
+  shortDesc: "免費開源的終端機 AI 助理執行環境：讓 Claude Code、Codex 等助理有地方住，並能用 hc 指令互相叫人、交接任務與回報（本身不是 AI 助理）"
+  shortDescEn: "A free, open-source runtime for terminal AI assistants: gives Claude Code, Codex and others a place to live and lets them call each other and hand off tasks and reports with the hc command (it is not an AI assistant itself)"
+  canonicalArticle: "herdr"
+  relatedArticles: ["multi-agent-swarm", "start-ai-agent", "install-claude-code"]
