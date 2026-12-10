@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<rect x="1" y="1" width="798" height="468" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="400" y="50" text-anchor="middle" fill="#0f3460" font-size="22" font-weight="bold">Join Muse, enter an invite code within 48 hours, both get 1B tokens</text>
+<g><rect x="30" y="90" width="170" height="150" rx="10" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+<circle cx="115" cy="120" r="18" fill="#0f3460"/><text x="115" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">1</text>
+<text x="115" y="168" text-anchor="middle" fill="#0f3460" font-size="16" font-weight="bold">Open muse.ai/join</text>
+<text x="115" y="212" text-anchor="middle" fill="#24292f" font-size="13"><tspan x="115" dy="0">On a computer,</tspan><tspan x="115" dy="18">pick Open on web</tspan></text></g>
+<g><rect x="220" y="90" width="170" height="150" rx="10" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+<circle cx="305" cy="120" r="18" fill="#0f3460"/><text x="305" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">2</text>
+<text x="305" y="168" text-anchor="middle" fill="#0f3460" font-size="16" font-weight="bold">Log in or<tspan x="315" dy="20">create account</tspan></text>
+<text x="305" y="212" text-anchor="middle" fill="#24292f" font-size="13"><tspan x="305" dy="0">Email + 6-digit code</tspan><tspan x="305" dy="18">Main screen = joined</tspan></text></g>
+<g><rect x="410" y="90" width="170" height="150" rx="10" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+<circle cx="495" cy="120" r="18" fill="#0f3460"/><text x="495" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">3</text>
+<text x="495" y="168" text-anchor="middle" fill="#0f3460" font-weight="bold" font-size="14">Settings →<tspan x="505" dy="20">Redeem code</tspan></text>
+<text x="495" y="212" text-anchor="middle" fill="#24292f" font-size="13"><tspan x="495" dy="0">Within 48 hours</tspan><tspan x="495" dy="18">enter 7YKZRA</tspan></text></g>
+<g><rect x="600" y="90" width="170" height="150" rx="10" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+<circle cx="685" cy="120" r="18" fill="#0f3460"/><text x="685" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">4</text>
+<text x="685" y="168" text-anchor="middle" fill="#0f3460" font-size="16" font-weight="bold">Confirm result</text>
+<text x="685" y="212" text-anchor="middle" fill="#24292f" font-size="13"><tspan x="685" dy="0">You and the inviter</tspan><tspan x="685" dy="18">each get 1B tokens</tspan></text></g>
+<line x1="200" y1="165" x2="218" y2="165" stroke="#1976d2" stroke-width="3"/><polygon points="218,159 226,165 218,171" fill="#1976d2"/><line x1="390" y1="165" x2="408" y2="165" stroke="#1976d2" stroke-width="3"/><polygon points="408,159 416,165 408,171" fill="#1976d2"/><line x1="580" y1="165" x2="598" y2="165" stroke="#1976d2" stroke-width="3"/><polygon points="598,159 606,165 598,171" fill="#1976d2"/>
+<rect x="30" y="270" width="740" height="160" rx="10" fill="#fff8e1" stroke="#f0c36d"/>
+<text x="50" y="305" fill="#24292f" font-size="15">• The code is entered in Settings after joining, not on the signup page</text>
+<text x="50" y="337" fill="#24292f" font-size="15">• Each account can redeem only once</text>
+<text x="50" y="369" fill="#24292f" font-size="15">• The code is a bonus, not a requirement to join</text>
+<text x="50" y="401" fill="#24292f" font-size="15">• Each code has a usage cap</text>
+<text x="770" y="455" text-anchor="end" fill="#8b949e" font-size="12">launchdock.app</text>
+</svg>

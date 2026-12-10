@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-05T03:44:46.617Z",
+  "_generated": "2026-12-10T04:38:35.233Z",
   "_description": "Auto-generated from concepts.yaml + article frontmatter. LLM 生成文章時參考此檔案做跨文章連結。執行 node scripts/generate-article-registry.mjs 重新產生。",
   "concepts": {
     "OpenClaw": {
@@ -1867,6 +1867,26 @@
       ],
       "concepts_referenced": [],
       "link": "/articles/openrouter-free-llm-api-key/"
+    },
+    {
+      "slug": "muse-ai-invite",
+      "title": "如果你在用AI，這會是最棒的聖誕禮物",
+      "description": "Muse 申請教學：加入後 48 小時內輸入邀請碼，你和邀請人都多拿 10 億 token。Meta（臉書）推出的個人 AI 助理 Muse，2026 年 12 月 10 日起開放台灣免費申請；台灣 App Store 在 2026 年 12 月 9 日晚上上架。這篇帶你從 muse.ai/join 加入 Muse，再在加入後 48 小時內到設定裡輸入邀請碼，你和分享邀請碼的人各拿 10 億 Muse token。附兌換位置、期限、次數限制和兌換不了時的檢查清單。",
+      "scene": "環境準備",
+      "difficulty": "入門",
+      "contentType": "tutorial",
+      "tags": [
+        "Muse",
+        "Meta",
+        "Agent",
+        "Token",
+        "申請"
+      ],
+      "prerequisites": [],
+      "modules": [],
+      "concepts_defined": [],
+      "concepts_referenced": [],
+      "link": "/articles/muse-ai-invite/"
     },
     {
       "slug": "join-claude-team",

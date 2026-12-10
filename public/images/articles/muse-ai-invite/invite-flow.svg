@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="system-ui, -apple-system, 'Noto Sans TC', sans-serif">
+<rect x="1" y="1" width="798" height="468" rx="12" fill="#f8fafc" stroke="#d0d7de"/>
+<text x="400" y="50" text-anchor="middle" fill="#0f3460" font-size="22" font-weight="bold">加入 Muse，48 小時內輸入邀請碼，雙方各得 10 億 token</text>
+<g><rect x="30" y="90" width="170" height="150" rx="10" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+<circle cx="115" cy="120" r="18" fill="#0f3460"/><text x="115" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">1</text>
+<text x="115" y="168" text-anchor="middle" fill="#0f3460" font-size="16" font-weight="bold">打開 muse.ai/join</text>
+<text x="115" y="196" text-anchor="middle" fill="#24292f" font-size="13"><tspan x="115" dy="0">用電腦就選</tspan><tspan x="115" dy="18">Open on web</tspan></text></g>
+<g><rect x="220" y="90" width="170" height="150" rx="10" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+<circle cx="305" cy="120" r="18" fill="#0f3460"/><text x="305" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">2</text>
+<text x="305" y="168" text-anchor="middle" fill="#0f3460" font-size="16" font-weight="bold">登入或建立帳號</text>
+<text x="305" y="196" text-anchor="middle" fill="#24292f" font-size="13"><tspan x="305" dy="0">email＋6 位數驗證碼</tspan><tspan x="305" dy="18">看到主畫面＝加入完成</tspan></text></g>
+<g><rect x="410" y="90" width="170" height="150" rx="10" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+<circle cx="495" cy="120" r="18" fill="#0f3460"/><text x="495" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">3</text>
+<text x="495" y="168" text-anchor="middle" fill="#0f3460" font-size="16" font-weight="bold">設定 → 兌換邀請碼</text>
+<text x="495" y="196" text-anchor="middle" fill="#24292f" font-size="13"><tspan x="495" dy="0">加入後 48 小時內</tspan><tspan x="495" dy="18">輸入 7YKZRA</tspan></text></g>
+<g><rect x="600" y="90" width="170" height="150" rx="10" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+<circle cx="685" cy="120" r="18" fill="#0f3460"/><text x="685" y="126" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="bold">4</text>
+<text x="685" y="168" text-anchor="middle" fill="#0f3460" font-size="16" font-weight="bold">確認兌換結果</text>
+<text x="685" y="196" text-anchor="middle" fill="#24292f" font-size="13"><tspan x="685" dy="0">你和邀請人</tspan><tspan x="685" dy="18">各得 10 億 token</tspan></text></g>
+<line x1="200" y1="165" x2="218" y2="165" stroke="#1976d2" stroke-width="3"/><polygon points="218,159 226,165 218,171" fill="#1976d2"/><line x1="390" y1="165" x2="408" y2="165" stroke="#1976d2" stroke-width="3"/><polygon points="408,159 416,165 408,171" fill="#1976d2"/><line x1="580" y1="165" x2="598" y2="165" stroke="#1976d2" stroke-width="3"/><polygon points="598,159 606,165 598,171" fill="#1976d2"/>
+<rect x="30" y="270" width="740" height="160" rx="10" fill="#fff8e1" stroke="#f0c36d"/>
+<text x="50" y="305" fill="#24292f" font-size="15">• 邀請碼不是在註冊頁填，是加入之後在設定裡輸入</text>
+<text x="50" y="337" fill="#24292f" font-size="15">• 每個帳號只能兌換一次</text>
+<text x="50" y="369" fill="#24292f" font-size="15">• 邀請碼是加碼，不是加入的條件</text>
+<text x="50" y="401" fill="#24292f" font-size="15">• 每個邀請碼有使用次數上限</text>
+<text x="770" y="455" text-anchor="end" fill="#8b949e" font-size="12">launchdock.app</text>
+</svg>
